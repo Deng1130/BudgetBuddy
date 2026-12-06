@@ -1,0 +1,15 @@
+-- =============================================================================
+-- BudgetBuddy Seed File (Intentionally No-Op)
+-- =============================================================================
+-- BudgetBuddy does not require seed data on a fresh deployment:
+--   1. All application tables (`profiles`, `expenses`, `recurring_bills`,
+--      `recurring_bill_instances`) are strictly user-scoped via foreign keys to
+--      `auth.users(id)` and enforced by Row Level Security (`auth.uid() = user_id`).
+--   2. Expense categories are defined in application code
+--      (`src/lib/constants/categories.ts`).
+--   3. New user profiles are created automatically on sign-up via the
+--      `on_auth_user_created` trigger (`public.handle_new_user()`).
+--
+-- To populate sample expenses or recurring bills after deploying:
+--   Sign up for an account in the running app and add entries through the UI.
+-- =============================================================================
